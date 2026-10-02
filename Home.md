@@ -28,4 +28,4 @@ Detailed technical documentation is available in the [`documentation`](../tree/m
 ## Project
 
 - **Current version:** 1.27
-- **Technology:** Python / Flask / Jinja2 / MySQL
+- **Technology:** Python / Flask / Jinja2 / JSON
